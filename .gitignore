@@ -43,3 +43,6 @@ proton-tkg/gst/
 # temp repos for patch generation
 .wine-exp11/
 __pycache__/
+
+# local scratch/working dirs (patch generation, pristine copies, build tests)
+/_*
